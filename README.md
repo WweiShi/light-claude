@@ -1,4 +1,4 @@
-# Workspace1 - 全功能 Agent 框架
+# Light Claude - 全功能 Agent 框架
 
 一个完整的 Agent 框架，集成工具调用、MCP 协议、子 Agent、团队协作、任务管理和上下文压缩，全部实现在单文件 Python 代码中。
 
