@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe -c \"import mcp; print\\(mcp.__version__\\)\")",
+      "Bash(C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe -c \"from mcp.server.fastmcp import FastMCP; print\\('OK'\\)\")",
+      "Bash(timeout 5 C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe calculator-mcp/server.py)",
+      "Bash(where npx *)",
+      "Bash(C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe -c \"import subprocess,os; r=subprocess.run\\(['npx','--version'],capture_output=True,text=True,creationflags=0x08000000\\); print\\('stdout:',r.stdout.strip\\(\\)\\); print\\('stderr:',r.stderr.strip\\(\\)\\); print\\('rc:',r.returncode\\)\")",
+      "Bash(C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe -c ' *)"
+    ]
+  }
+}

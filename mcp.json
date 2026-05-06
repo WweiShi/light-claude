@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "calculator": {
+      "command": "C:/Users/ROG/AppData/Local/Programs/Python/Python310/python.exe",
+      "args": ["calculator-mcp/server.py"],
+      "transport": "stdio"
+    },
+    "amap-maps": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@amap/amap-maps-mcp-server"
+      ],
+      "env": {
+        "AMAP_MAPS_API_KEY": "c6a38b3850dcc8e81f36f5e92bc8b04e"
+      }
+    }
+  }
+}
